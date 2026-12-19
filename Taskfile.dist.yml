@@ -18,7 +18,6 @@ tasks:
     cmds:
       - echo "Installing project dependencies..."
       - mise install
-      - lefthook install
       - pip3 install -e ".[dev]"
       - echo "✅ Setup complete! You can now run 'task --list' to see available commands."
 
